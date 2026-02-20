@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/speech-emotion-recognition"
+    ],
+    "python.analysis.autoImportCompletions": true
+}
